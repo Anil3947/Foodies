@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Foodies</title>
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">Foodies<span>.</span></a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="my-orders">My Orders</a>
+            <a href="account.jsp">Account</a>
+        </nav>
+
+        <a href="cart.jsp" class="cart-link">Cart</a>
+    </header>
+
+    <main class="login-section">
+        <div class="login-card">
+
+            <div class="login-heading">
+                <h1>Welcome Back!</h1>
+                <p>Login to continue your delicious journey.</p>
+            </div>
+
+            <form id="loginForm" action="login" method="post">
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter your password"
+                        required>
+                </div>
+
+                <div class="form-options">
+                    <label class="remember">
+                        <input type="checkbox" id="remember">
+                        Remember me
+                    </label>
+                    <a href="#" id="forgotPassword">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="login-btn">Login</button>
+
+            </form>
+
+            <div class="register-link">
+                <p>Don't have an account?
+                    <a href="register.html">Create Account</a>
+                </p>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Foodies. All rights reserved.</p>
+    </footer>
+
+    <script src="js/password-toggle.js"></script>
+    <script src="js/login.js"></script>
+
+</body>
+</html>

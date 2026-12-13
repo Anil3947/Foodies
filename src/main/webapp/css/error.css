@@ -1,0 +1,147 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'DM Sans', Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #FFF8F1;
+    color: #29211D;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 7%;
+    background: #FFFFFF;
+    border-bottom: 1px solid #F0E5DC;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #29211D;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #D92D0B;
+}
+
+.header nav {
+    display: flex;
+    gap: 30px;
+}
+
+.header nav a,
+.cart-link {
+    text-decoration: none;
+    color: #49413C;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.header nav a:hover,
+.cart-link:hover {
+    color: #D92D0B;
+}
+
+.error-section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.error-card {
+    max-width: 550px;
+    text-align: center;
+    background: #FFFFFF;
+    padding: 55px 40px;
+    border: 1px solid #F0E5DC;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(70, 40, 20, 0.07);
+}
+
+.error-number {
+    font-size: 100px;
+    font-weight: 800;
+    color: #D92D0B;
+    line-height: 1.2;
+}
+
+.error-card h1 {
+    font-size: 27px;
+    margin: 15px 0;
+}
+
+.error-card p {
+    color: #81766E;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.home-btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #D92D0B;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.home-btn:hover {
+    background: #B92308;
+}
+
+.restaurant-link {
+    display: block;
+    margin-top: 20px;
+    color: #D92D0B;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.footer {
+    text-align: center;
+    padding: 22px;
+    background: #FFFFFF;
+    border-top: 1px solid #F0E5DC;
+    color: #81766E;
+    font-size: 12px;
+}
+
+@media (max-width: 650px) {
+    .header {
+        padding: 16px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .header nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .error-card {
+        padding: 40px 22px;
+    }
+
+    .error-number {
+        font-size: 75px;
+    }
+}

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurants | Foodies</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/restaurants.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Foodies home">
+            <span class="brand-mark">🍴</span><span>Foodies</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+        <nav class="main-nav" id="mainNav">
+            <a href="index.html">Home</a>
+            <a class="active" href="restaurants.html">Restaurants</a>
+            <a href="my-orders">Orders</a>
+            <a href="cart.jsp">Cart</a>
+            <a href="account.jsp">Account</a>
+        </nav>
+        <a class="profile-link" href="account.jsp" aria-label="My account">♙</a>
+    </header>
+
+    <main class="page-shell">
+        <section class="toolbar" aria-label="Find restaurants">
+            <label class="search-box">
+                <span aria-hidden="true">⌕</span>
+                <input type="search" id="restaurantSearch" placeholder="Search restaurants..." autocomplete="off">
+            </label>
+            
+        </section>
+
+        <div class="listing-layout">
+            <aside class="filter-panel">
+                <div class="filter-heading">
+                    <h2>Filter By</h2>
+                    <button type="button" id="clearFilters" class="clear-button">Clear all</button>
+                </div>
+
+                <section class="filter-group">
+                    <h3>Cuisine</h3>
+                    <label class="check-row"><input type="checkbox" name="cuisine" value="Burgers"> <span>Burgers</span></label>
+                    <label class="check-row"><input type="checkbox" name="cuisine" value="Pizza"> <span>Pizza</span></label>
+                    <label class="check-row"><input type="checkbox" name="cuisine" value="Biryani"> <span>Biryani</span></label>
+                    <label class="check-row"><input type="checkbox" name="cuisine" value="South Indian"> <span>South Indian</span></label>
+                    <label class="check-row"><input type="checkbox" name="cuisine" value="Chinese"> <span>Chinese</span></label>
+                    <label class="check-row"><input type="checkbox" name="cuisine" value="Indian"> <span>Indian</span></label>
+                    <label class="check-row"><input type="checkbox" name="cuisine" value="Healthy Food"> <span>Healthy Food</span></label>
+                </section>
+
+                <div class="filter-divider"></div>
+                <section class="filter-group">
+                    <h3>Rating</h3>
+                    <label class="rating-row"><input type="radio" name="rating" value="4"> <span class="stars">★</span> 4.0 &amp; above</label>
+                    <label class="rating-row"><input type="radio" name="rating" value="3.5"> <span class="stars">★</span> 3.5 &amp; above</label>
+                    <label class="rating-row"><input type="radio" name="rating" value="3"> <span class="stars">★</span> 3.0 &amp; above</label>
+                </section>
+                <div class="filter-divider"></div>
+                <section class="filter-group">
+                    <h3>Delivery Time</h3>
+                    <label class="check-row"><input type="checkbox" id="quickDelivery"> <span>Under 30 minutes</span></label>
+                </section>
+            </aside>
+
+            <section class="restaurant-content">
+                <div class="results-heading">
+                    <div>
+                        <p class="eyebrow">FIND YOUR NEXT FAVOURITE</p>
+                        <h1>Top Restaurants</h1>
+                        <p class="result-count" id="resultCount">Showing 6 restaurants</p>
+                    </div>
+                    <label class="sort-control">Sort by
+                        <select id="sortSelect">
+                            <option value="recommended">Recommended</option>
+                            <option value="rating">Rating: high to low</option>
+                            <option value="delivery">Delivery time: low to high</option>
+                        </select>
+                    </label>
+                </div>
+
+                <div class="restaurant-grid" id="restaurantGrid">
+                    <article class="restaurant-card" data-name="Paradise Biryani" data-cuisine="Biryani" data-rating="3.9" data-delivery="35">
+                        <a class="restaurant-image" href="restaurant-menu?restaurant=1">
+                            <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=900&q=85" alt="A serving of aromatic biryani">
+                            <span class="image-tag">Bestseller</span>
+                        </a>
+                        <div class="card-info">
+                            <div class="card-title-row"><h2>Paradise Biryani</h2><span class="rating"><b>★</b> 3.9	</span></div>
+                            <p class="cuisine">Biryani · Indian</p>
+                            <p class="delivery"><span>◷</span> 30–40 min <span class="dot">•</span> ₹₹</p>
+                        </div>
+                    </article>
+
+                    <article class="restaurant-card" data-name="Pizza Hut" data-cuisine="Pizza" data-rating="4.4" data-delivery="30">
+                        <a class="restaurant-image" href="restaurant-menu?restaurant=2">
+                            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=85" alt="Freshly baked pizza">
+                            
+                        </a>
+                        <div class="card-info">
+                            <div class="card-title-row"><h2>Pizza Hut</h2><span class="rating"><b>★</b> 4.4</span></div>
+                            <p class="cuisine">Pizza · Italian</p>
+                            <p class="delivery"><span>◷</span> 25–35 min <span class="dot">•</span> ₹₹</p>
+                        </div>
+                    </article>
+
+                    <article class="restaurant-card" data-name="Dominos" data-cuisine="Pizza Fast Food" data-rating="3.4" data-delivery="28">
+                        <a class="restaurant-image" href="restaurant-menu?restaurant=3">
+                            <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=900&q=85" alt="Pizza with fresh toppings">
+                            
+                        </a>
+                        <div class="card-info">
+                            <div class="card-title-row"><h2>Dominos</h2><span class="rating"><b>★</b> 3.4</span></div>
+                            <p class="cuisine">Pizza · Fast Food</p>
+                            <p class="delivery"><span>◷</span> 25–30 min <span class="dot">•</span> ₹₹</p>
+                        </div>
+                    </article>
+
+                    <article class="restaurant-card" data-name="Mehfil" data-cuisine="Indian" data-rating="4.0" data-delivery="32">
+                        <a class="restaurant-image" href="restaurant-menu?restaurant=4">
+                            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=85" alt="Indian curry and rice dishes">
+                            
+                        </a>
+                        <div class="card-info">
+                            <div class="card-title-row"><h2>Mehfil</h2><span class="rating"><b>★</b> 4.0</span></div>
+                            <p class="cuisine">Indian · Biryani</p>
+                            <p class="delivery"><span>◷</span> 30–40 min <span class="dot">•</span> ₹₹</p>
+                        </div>
+                    </article>
+
+                    <article class="restaurant-card" data-name="Subway" data-cuisine="Healthy Food" data-rating="4.1" data-delivery="24">
+                        <a class="restaurant-image" href="restaurant-menu?restaurant=5">
+                            <img src="https://images.unsplash.com/photo-1554433607-66b5efe9d304?auto=format&fit=crop&w=900&q=85" alt="Fresh sandwich with vegetables">
+                            
+                        </a> 
+                        <div class="card-info">
+                            <div class="card-title-row"><h2>Subway</h2><span class="rating"><b>★</b> 4.1</span></div>
+                            <p class="cuisine">Healthy Food · Sandwiches</p>
+                            <p class="delivery"><span>◷</span> 20–30 min <span class="dot">•</span> ₹</p>
+                        </div>
+                    </article>
+
+                    
+                </div>
+                <div class="empty-state" id="emptyState" hidden>
+                    <span>🍽️</span>
+                    <h2>No restaurants found</h2>
+                    <p>Try changing your search or filters.</p>
+                    <button type="button" id="emptyClear">Clear filters</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="index.html"><span class="brand-mark">🍴</span><span>Foodies</span></a>
+        <p>Good food. Good mood. Delivered with love.</p>
+        <span>© 2026 Foodies. All rights reserved.</span>
+    </footer>
+    <script src="js/restaurants.js"></script>
+</body>
+</html>

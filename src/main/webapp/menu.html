@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu | Foodies</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+
+<body>
+
+<header class="site-header">
+
+    <a href="index.html" class="brand">
+        <span class="brand-mark">🍴</span>
+        Foodies
+    </a>
+
+    <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="restaurants.html">Restaurants</a>
+        <a href="my-orders">Orders</a>
+        <a href="account.jsp">Account</a>
+    </nav>
+
+    <a href="cart.jsp" class="cart-link">
+        🛒 Cart <span id="cartCount">0</span>
+    </a>
+
+</header>
+
+
+<main class="page-container">
+
+    <!-- Restaurant Details -->
+
+    <section class="restaurant-banner">
+
+        <div class="restaurant-photo">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1000&q=85"
+                 alt="Restaurant pizza">
+        </div>
+
+        <div class="restaurant-details">
+
+            <p class="eyebrow">WELCOME TO FOODIES</p>
+
+            <h1>Pizza Hut</h1>
+
+            <p class="restaurant-category">
+                Pizza · Italian · Fast Food
+            </p>
+
+            <div class="restaurant-meta">
+                <span>⭐ 4.5 Rating</span>
+                <span>◷ 25–35 min</span>
+                <span>₹₹ Moderate</span>
+            </div>
+
+            <p class="restaurant-description">
+                Enjoy delicious pizzas prepared with fresh
+                ingredients and your favourite toppings.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Menu Heading -->
+
+    <section class="menu-heading">
+
+        <div>
+            <p class="eyebrow">MADE FRESH FOR YOU</p>
+            <h2>Explore Our Menu</h2>
+            <p>Choose your favourite food and add it to your cart.</p>
+        </div>
+
+    </section>
+
+
+    <!-- Menu Items -->
+
+    <section class="menu-grid" id="menuGrid">
+
+        <!-- Margherita Pizza -->
+
+        <article class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=700&q=85"
+                 alt="Margherita Pizza">
+
+            <div class="food-info">
+
+                <h3>Margherita Pizza</h3>
+
+                <p>Classic cheese pizza with fresh tomato sauce.</p>
+
+                <div class="food-bottom">
+
+                    <strong>₹199</strong>
+
+                    <button class="add-btn"
+                            data-id="4"
+                            data-name="Margherita Pizza"
+                            data-price="199">
+                        Add +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- Farmhouse Pizza -->
+
+        <article class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=700&q=85"
+                 alt="Farmhouse Pizza">
+
+            <div class="food-info">
+
+                <h3>Farmhouse Pizza</h3>
+
+                <p>Loaded with onion, capsicum and vegetables.</p>
+
+                <div class="food-bottom">
+
+                    <strong>₹299</strong>
+
+                    <button class="add-btn"
+                            data-id="5"
+                            data-name="Farmhouse Pizza"
+                            data-price="299">
+                        Add +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- Paneer Pizza -->
+
+        <article class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=700&q=85"
+                 alt="Paneer Pizza">
+
+            <div class="food-info">
+
+                <h3>Paneer Pizza</h3>
+
+                <p>Delicious paneer with cheese and special spices.</p>
+
+                <div class="food-bottom">
+
+                    <strong>₹279</strong>
+
+                    <button class="add-btn"
+                            data-id="6"
+                            data-name="Paneer Pizza"
+                            data-price="279">
+                        Add +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- Cheese Burst Pizza -->
+
+        <article class="food-card">
+
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=85"
+                 alt="Cheese Pizza">
+
+            <div class="food-info">
+
+                <h3>Cheese Burst Pizza</h3>
+
+                <p>Extra cheese with a rich and creamy flavour.</p>
+
+                <div class="food-bottom">
+
+                    <strong>₹329</strong>
+
+                    <button class="add-btn"
+                            data-id="16"
+                            data-name="Cheese Burst Pizza"
+                            data-price="329">
+                        Add +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </section>
+
+</main>
+
+
+<footer class="site-footer">
+
+    <a href="index.html" class="brand">
+        <span class="brand-mark">🍴</span>
+        Foodies
+    </a>
+
+    <p>Good food. Good mood. Delivered with love.</p>
+
+    <span>© 2026 Foodies. All rights reserved.</span>
+
+</footer>
+
+
+<script src="js/menu.js"></script>
+
+</body>
+</html>
